@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/node": "^25.6.2"
+  },
+  "dependencies": {
+    "git": "^0.1.5"
+  }
+}
