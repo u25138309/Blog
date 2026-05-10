@@ -1,0 +1,23 @@
+services:
+  strapi:
+    build: ./backend
+    container_name: strapi
+    ports:
+      - "1337:1337"
+    volumes:
+      - strapi_db:/app/.tmp
+      - strapi_uploads:/app/public/uploads
+
+  nuxt:
+    build: ./frontend
+    container_name: nuxt
+    ports:
+      - "3000:3000"
+    environment:
+      - NUXT_PUBLIC_API_URL=http://strapi:1337
+    depends_on:
+      - strapi
+
+volumes:
+  strapi_db:
+  strapi_uploads:
