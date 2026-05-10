@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Env files
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.idea
+.fleet
+
+# Logs
+*.log
+
+# Build outputs
+dist
